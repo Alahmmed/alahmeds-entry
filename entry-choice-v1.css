@@ -1,0 +1,15 @@
+body{background:#faf7ef;color:#153f37;margin:0;min-height:100vh;display:grid;place-items:center}
+main{width:min(88vw,710px);margin:4rem auto;padding:0;box-sizing:border-box}
+h1{font:normal clamp(42px,7vw,69px)/1.12 Georgia,serif;margin:10px 0 36px;letter-spacing:-.03em}
+h1 span{font-size:.68em;color:#96542c;white-space:nowrap}
+#chooser>p{text-transform:uppercase;letter-spacing:.2em;font-size:12px;font-weight:700}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.choices>*{display:grid;align-content:start;gap:8px;box-sizing:border-box;border-radius:20px;padding:30px 25px;border:1px solid #d6d8ce;text-align:left;text-decoration:none;transition:box-shadow .2s}
+.choices a{color:#faf7ef;background:#153f37}
+.choices button{background:#fffefa;color:#153f37}
+.choices>*:hover{box-shadow:0 6px 22px #153f3724}
+.choices b{font:normal 31px Georgia,serif}
+.choices small{font-size:15px;opacity:.88}
+.choices i{font-size:24px;color:#b7753b;font-style:normal;margin-bottom:18px}
+.choices a i{color:#f6cc90}
+@media(max-width:620px){.choices{grid-template-columns:1fr}.choices>*{padding:20px}.choices i{margin-bottom:6px}}
